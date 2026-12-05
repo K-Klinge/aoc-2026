@@ -16,7 +16,7 @@ fun main() {
 
         var result = 0
         for (i in 1..<input.length) {
-            val prev = input[i - 1];
+            val prev = input[i - 1]
             val next = input[i]
 
             val distanceVec = offsets.getValue(prev)
@@ -48,7 +48,7 @@ fun main() {
 
     fun part2(input: List<String>): Int {
         val input = input[0]
-        var availableWaypoints = getWaypointCounts(input);
+        var availableWaypoints = getWaypointCounts(input)
 
         var result = 0
         var prev = 'r'

@@ -13,7 +13,7 @@ fun main() {
     }
 
     fun calculateResult(sorted: Map<Int, Int>): Int {
-        var result = 1;
+        var result = 1
         for (i in 0 until 3) {
             result *= sorted.keys.elementAt(i)
         }
@@ -22,13 +22,13 @@ fun main() {
     
     fun part1(input: List<String>): Int {
         val counter = getCounts(input)
-        val sorted = counter.toList().sortedBy { (_, v) -> -v }.toMap();
+        val sorted = counter.toList().sortedBy { (_, v) -> -v }.toMap()
         return calculateResult(sorted)
     }
 
     fun part2(input: List<String>): Int {
         val counter = getCounts(input)
-        val sorted = counter.toList().sortedBy { (_, v) -> v }.toMap();
+        val sorted = counter.toList().sortedBy { (_, v) -> v }.toMap()
         return calculateResult(sorted)
     }
 
